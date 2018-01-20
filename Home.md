@@ -1,0 +1,20 @@
+This repository contains code for a PacMan Clock. The code is a modification of code from an Instructable by TechKiwiGadgets https://www.instructables.com/id/Retro-Pac-Man-Clock/ <br />
+The purpose of the modification is to allow the design to work with an HX8357C 480X320 TFT display.<br />
+Because the HX8357C is not a touch screen enabled display. The original work by TechKiwiGadgets was modified <br />
+to work with two push buttons which allows you to set the time.<br /> 
+<br />
+The original code was written for use with a 320X240 display. So, I have made modifications that added additional graphics to extend the playing field and munch-able dots.
+<br /><br />
+The first photo shows the clock with RTC module and buttons. The red button is the "Setup Select" button. You use this button to enter setup and advance a selection indicator.
+<br />
+Once the selection is made. Pressing the black button advances or decrements the selected value (Hours (+ or -), or Minutes (+ or -))
+<br /><br />
+![Client Photo](https://github.com/bonnette/Pac_Clock/blob/master/pac_clock_btn.jpg)
+<br /><br />
+The second photo shows the clock in setup mode
+<br />
+Note that there is a small red dot on the plus sign of the hours selection. This means that the hours will increment each time you press the black button.
+<br/>
+Pressing the red button again will advance the red dot to the Hours Minus sign. Pressing the red button again will advance the selection to the Minutes Plus. Press it again and it advances to Minute minus. And finally pressing it again exits setup mode and saves the time.
+<br /><br />
+![Client Photo](https://github.com/bonnette/Pac_Clock/blob/master/pac_setup.jpg)
