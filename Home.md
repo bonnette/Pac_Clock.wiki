@@ -3,7 +3,8 @@ The purpose of the modification is to allow the design to work with an HX8357C 4
 Because the HX8357C is not a touch screen enabled display. The original work by TechKiwiGadgets was modified
 to work with two push buttons which provide for you a way to set the time.<br /> 
 <br />
-The original code was written for use with a 320X240 display. So, I have made modifications that added additional graphics to extend the playing field and munch-able dots.
+The original code was written for use with a 320X240 display. So, I have made modifications that added additional graphics to extend the playing field and munch-able dots. Extending the graphics to fit the screen meant that a great deal of the Ghost and PacMan movement code had to be modified. Keeping the Ghost from eating the dots was quite a chore and made me appreciate all of the work done by the original author (TechKiwiGadgets). Be sure to visit his "Instructable" at:<br/>
+https://www.instructables.com/id/Retro-Pac-Man-Clock/  
 <br /><br />
 The first photo shows the clock with RTC module and buttons. The red button is the "Setup Select" button. You use this button to enter setup and advance a selection indicator.
 <br />
