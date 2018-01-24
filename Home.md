@@ -10,7 +10,7 @@ The first photo shows the clock with RTC module and buttons. The red button is t
 <br />
 Once the selection is made. Pressing the green button advances or decrements the selected value (Hours (+ or -), or Minutes (+ or -))
 <br /><br />
-![Client Photo](https://github.com/bonnette/Pac_Clock/blob/master/pac_clock_btn.jpg)
+![Client Photo](https://github.com/bonnette/Pac_Clock/blob/master/photos/pac_clock_btn.jpg)
 <br /><br />
 The second photo shows the clock in setup mode
 <br />
@@ -18,4 +18,4 @@ Note that there is a small red dot on the plus sign of the hours selection. This
 <br/>
 Pressing the red button again will advance the red dot to the Hours Minus sign. Pressing the red button again will advance the selection to the Minutes Plus. Press it again and it advances to Minute minus. And finally pressing it again exits setup mode and saves the time.
 <br /><br />
-![Client Photo](https://github.com/bonnette/Pac_Clock/blob/master/pac_setup.jpg)
+![Client Photo](https://github.com/bonnette/Pac_Clock/blob/master/photos/pac_setup.jpg)
