@@ -13,7 +13,8 @@ The differences between this clock and TechKiwiGadgets clock:
 - You can only watch the game. There is no interaction.
 - No touch screen.
 - 480 X 320 TFT (instead of 320 X 240)
-- Larger font<br /><br />
+- Larger font
+- The setup screen does not fill the screen<br /><br />
 The first photo shows the clock with RTC module and buttons. The red button is the "Setup / Select" button. You use this button to enter setup mode.
 <br /><br />
 ![Client Photo](https://github.com/bonnette/Pac_Clock/blob/master/photos/pac_clock_btn.jpg)
