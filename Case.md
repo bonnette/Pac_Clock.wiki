@@ -1,6 +1,8 @@
-A 3d printed case is still under development. <br/>
-The design files will be released on Thingiverse.com in the near future.<br/>
-The first part of this project is a holder called a "cradle". The Arduino/TFT modules slide into the cradle to make it easy to remove the arduino / RTC / TFT for programming.<br/>Note that there is a holder for the RTC on the rear of the cradle.<br/>
+The 3D printed case can be found on Thingiverse.com.<br/>
+https://www.thingiverse.com/thing:2790349
+<br />
+The Arduino Mega/TFT holder is called a "cradle". The Arduino/TFT modules slide into the cradle to make it easy to remove the arduino / RTC / TFT for programming.<br/>Note that there is a holder for the RTC on the rear of the cradle.<br/>
+The rear panel with buttons installed is designed to slide in and out of the case when needed.
 (See Photos)<br/>
 ![Client Photo](https://github.com/bonnette/Pac_Clock/blob/master/photos/pac_cradle.jpg)
 <br/>
