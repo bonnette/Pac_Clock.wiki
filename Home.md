@@ -24,5 +24,6 @@ The second photo shows the clock in setup mode
 Note that there is a small red dot on the plus sign of the hours selection. This means that the hour display is selected and will increment each time you press the green (up/down) button.
 <br/>
 Pressing the red button again will advance the red dot to the "Hours Minus" selection. Pressing the red button again will advance the selection to "Minutes Plus". Press it again and it advances to "Minute Minus". Each press of the red button (setup button) advances to the next selection. Selecting "Save" saves the time and exits setup. Selecting "Exit" exits setup without saving the time.
-<br /><br />
+<br/><br/>
+
 ![Client Photo](https://github.com/bonnette/Pac_Clock/blob/master/photos/pac_setup.jpg)
